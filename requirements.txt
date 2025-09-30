@@ -8,7 +8,9 @@ pillow==10.3.0
 
 # Model helpers
 bitsandbytes==0.43.0        # 4-bit quantization for Codestral
-mistral-common==0.3.0
+# mistral-common pinned to 0.3.0 was removed because it's not available on PyPI.
+# Use the latest compatible PyPI release. Update if your code requires a specific older API.
+mistral-common==1.8.5
 accelerate==0.27.2          # optional, speeds up multi-GPU / bf16 loading
 
 # Plotting libraries (for executing generated code and rendering charts)

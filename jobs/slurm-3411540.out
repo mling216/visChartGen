@@ -1,0 +1,7 @@
+/fs/ess/PAS1575/chartgen_venv/lib64/python3.9/site-packages/networkx/utils/backends.py:135: RuntimeWarning: networkx backend defined more than once: nx-loopback
+  backends.update(_get_backends("networkx.backends"))
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [01:15<01:15, 75.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [02:07<00:00, 61.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [02:07<00:00, 63.56s/it]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Processing chart images:   0%|          | 0/1 [00:00<?, ?it/s]/fs/ess/PAS1575/chartgen_venv/lib64/python3.9/site-packages/transformers/generation/configuration_utils.py:515: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+Processing chart images: 100%|██████████| 1/1 [00:13<00:00, 13.64s/it]Processing chart images: 100%|██████████| 1/1 [00:13<00:00, 13.64s/it]
